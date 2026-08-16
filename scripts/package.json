@@ -1,0 +1,10 @@
+{
+  "name": "deploy-wizard-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SSH executor for deploy-wizard skill",
+  "dependencies": {
+    "ssh2": "^1.16.0"
+  }
+}
